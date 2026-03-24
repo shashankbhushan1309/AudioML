@@ -1,0 +1,92 @@
+[
+  {
+    "segment_id": "825780_0001",
+    "reference": "अब काफी अच्छा होता है क्योंकि उनकी जनसंख्या बहुत कम दी जा रही है",
+    "pretrained_output": "अब काफी अच्छा होता है कि उनकी जनसंख्या बहुत कम दी जा रही है",
+    "notes": "क्योंकि → कि (short function word merge)"
+  },
+  {
+    "segment_id": "825780_0002",
+    "reference": "अनुभव करके कुछ लिखना था तो वह तो बिना देखिए नहीं हो सकती थी",
+    "pretrained_output": "अनुभव करके कुछ लिखना था तो बिना देखिये नही हो सकती थी",
+    "notes": "Missing 'वह तो', नहीं→नही, देखिए→देखिये"
+  },
+  {
+    "segment_id": "825727_0001",
+    "reference": "वही अपना खेती बाड़ी और क्या",
+    "pretrained_output": "वही अपना खेती बाड़ी और क्या",
+    "notes": "Perfect transcription — easy utterance"
+  },
+  {
+    "segment_id": "825727_0003",
+    "reference": "मौनता का अर्थ क्या होता है",
+    "pretrained_output": "मोनता का अर्थ क्या होता है",
+    "notes": "मौनता→मोनता (vowel diacritic error)"
+  },
+  {
+    "segment_id": "988596_0001",
+    "reference": "सर आपकी इच्छा जय सियाराम",
+    "pretrained_output": "सर आपकी इच्छा जय श्री राम",
+    "notes": "सियाराम→श्री राम (proper noun variant)"
+  },
+  {
+    "segment_id": "988596_0004",
+    "reference": "जी फीडबैक मिलने पर सुधार करना",
+    "pretrained_output": "जी feedback मिलने पर सुधार करना",
+    "notes": "फीडबैक→feedback (script mismatch — English leaked)"
+  },
+  {
+    "segment_id": "825780_0005",
+    "reference": "एक सिंपल और सादा वे में",
+    "pretrained_output": "एक सिंपल और सादा way में",
+    "notes": "वे→way (English leak for Hindi word)"
+  },
+  {
+    "segment_id": "825727_0008",
+    "reference": "आने वाली चुनौतियों का इंतजार करना",
+    "pretrained_output": "आने वाली चुनौतियों का इंतज़ार करना",
+    "notes": "इंतजार→इंतज़ार (nukta variation — both valid)"
+  },
+  {
+    "segment_id": "988596_0010",
+    "reference": "हम्म बहुत प्योर हार्ट रहता है सबका",
+    "pretrained_output": "बहुत pure heart रहता है सबका",
+    "notes": "Missing हम्म filler, प्योर→pure हार्ट→heart (English leak)"
+  },
+  {
+    "segment_id": "825780_0012",
+    "reference": "पूजा और प्रार्थना में शामिल होना",
+    "pretrained_output": "पूजा और प्रार्थना में शामिल होना",
+    "notes": "Perfect transcription"
+  },
+  {
+    "segment_id": "988596_0015",
+    "reference": "डिश बनाते हैं वो ट्रेडिशनल डिशेस बनाते हैं",
+    "pretrained_output": "dish बनाते है वो traditional dishes बनाते है",
+    "notes": "Multiple English leaks + हैं→है (diacritic loss)"
+  },
+  {
+    "segment_id": "825727_0018",
+    "reference": "विविधता और कीमत के मामले में बाजारों की तुलना मोल से करना",
+    "pretrained_output": "विविधता और कीमत के मामले में बाजारों की तुलना मॉल से करना",
+    "notes": "मोल→मॉल (acoustic confusion — different meaning)"
+  },
+  {
+    "segment_id": "825780_0020",
+    "reference": "हाँ और यहाँ पर सारी सुविधा है पार्किंग के लिए भी अलग से",
+    "pretrained_output": "हां और यहां पर सारी सुविधा है parking के लिए भी अलग से",
+    "notes": "हाँ→हां (variant), पार्किंग→parking (English leak)"
+  },
+  {
+    "segment_id": "988596_0022",
+    "reference": "पच्चीस लोग आए थे और तीन सौ चौवन रुपये खर्च हुए",
+    "pretrained_output": "25 लोग आए थे और 354 रुपये खर्च हुए",
+    "notes": "Number words converted to digits by model"
+  },
+  {
+    "segment_id": "825727_0025",
+    "reference": "मेरे पास दो सौ पचास रुपये हैं",
+    "pretrained_output": "मेरे पास 250 रुपये हैं",
+    "notes": "Number compound → digits"
+  }
+]
